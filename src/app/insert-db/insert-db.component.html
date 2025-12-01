@@ -1,0 +1,51 @@
+<h1 class="title">🎓 Student Insert Details</h1>
+<br>
+<div class="form-container">
+  <div class="form-card pastel-card">
+    <form #studentForm="ngForm" (ngSubmit)="addstudentdata()">
+      
+      <div class="form-group">
+        <label>Name:</label>
+        <input
+          type="text"
+          [(ngModel)]="studentData.Name"
+          name="uname"
+          id="uname"
+          placeholder="Enter full name"
+          required
+          #uname="ngModel"
+        />
+        <span *ngIf="uname.invalid && uname.touched" class="error-text">* Required</span>
+      </div>
+
+      <div class="form-group">
+        <label>Age:</label>
+        <input
+          type="number"
+          [(ngModel)]="studentData.Age"
+          name="age"
+          placeholder="Enter age"
+          min="18"
+          max="80"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label>Mark:</label>
+        <input
+          type="number"
+          [(ngModel)]="studentData.Mark"
+          name="mark"
+          placeholder="Enter mark"
+          required
+        />
+      </div>
+
+      <div class="button-container">
+        <button type="submit" class="submit-btn pastel-submit-btn">Save</button>
+      </div>
+
+    </form>
+  </div>
+</div>

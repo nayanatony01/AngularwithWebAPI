@@ -1,0 +1,33 @@
+<h1 class="title">All Student Details</h1>
+
+<button class="insert-btn" routerLink="/ins">＋ Insert Details</button>
+
+<div class="pastel-card">
+  <table class="pastel-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Mark</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of Getdata">
+        <td>{{ p.Name }}</td>
+        <td>{{ p.Age }}</td>
+        <td>{{ p.Mark }}</td>
+
+        <td class="actions">
+          <button class="delete-btn" (click)="delete(p.Id)">Delete</button>
+
+          <a class="details-link" [routerLink]="['/selectdetails', p.Id]">Details</a>
+
+          <a class="edit-link" [routerLink]="['/editdetais', p.Id]">Edit</a>
+        </td>
+      </tr>
+    </tbody>
+
+  </table>
+</div>

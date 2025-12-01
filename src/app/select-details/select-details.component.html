@@ -1,0 +1,21 @@
+<h2 class="details-title">Student Details</h2>
+
+<div class="pastel-details-card" *ngIf="student">
+
+    <h3 class="student-name">{{ student.Name | uppercase }} Details</h3>
+
+    <div class="detail-item">
+        <span class="label">Age:</span> {{ student.Age }}
+    </div>
+
+    <div class="detail-item">
+        <span class="label">Mark:</span> {{ student.Mark }}
+    </div>
+
+    <div class="btn-wrapper">
+        <button class="edit-btn" [routerLink]="['/editdetais', student.Id]">
+            Edit
+        </button>
+    </div>
+
+</div>

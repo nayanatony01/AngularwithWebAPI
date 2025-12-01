@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Title */
+.details-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #6d6aa5;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Card */
+.pastel-details-card {
+  max-width: 500px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid rgba(240, 220, 255, 0.9);
+  box-shadow: 0 10px 25px rgba(205, 185, 255, 0.25);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Student Name */
+.student-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #e07993;
+  margin-bottom: 20px;
+  letter-spacing: 0.8px;
+  text-align: center;
+}
+
+/* Detail Items */
+.detail-item {
+  margin: 12px 0;
+  font-size: 18px;
+  color: #555;
+}
+
+.label {
+  font-weight: 600;
+  color: #e07993;
+  display: inline-block;
+  width: 70px;
+}
+
+/* Edit Button */
+.btn-wrapper {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #e8d9ff, #cfe3ff);
+  color: #5a4ea3;
+  padding: 10px 26px;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(180, 160, 255, 0.3);
+}
+
+.edit-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #f1e6ff, #d8ecff);
+}
+
+/* Smooth card animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Page Title */
+.edit-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #6d6aa5;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Pastel Card */
+.pastel-edit-card {
+  max-width: 480px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(230, 210, 255, 0.9);
+  box-shadow: 0 12px 28px rgba(200, 180, 255, 0.25);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.6s ease;
+}
+
+/* Input Group */
+.input-group {
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e07993;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Pastel Input Fields */
+.pastel-input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #e4d8ff;
+  background: #faf7ff;
+  font-size: 15px;
+  color: #555;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.pastel-input:focus {
+  border-color: #c8b6ff;
+  background: #fffaff;
+  box-shadow: 0 0 8px rgba(180, 160, 255, 0.3);
+}
+
+/* Buttons Row */
+.btn-row {
+  text-align: center;
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Update Button */
+.update-btn {
+  background: linear-gradient(135deg, #e8d9ff, #cde8ff);
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: none;
+  font-size: 15px;
+  color: #5a4ea3;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(180, 160, 255, 0.3);
+}
+
+.update-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #f0e6ff, #d6ecff);
+}
+
+/* Home Button */
+.home-btn {
+  background: #ffe4f0;
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: none;
+  color: #b45b86;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 180, 200, 0.35);
+}
+
+.home-btn:hover {
+  background: #ffd7e8;
+  transform: translateY(-3px);
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

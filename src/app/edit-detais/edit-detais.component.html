@@ -1,0 +1,25 @@
+<h1 class="edit-title">Edit Details</h1>
+
+<div class="pastel-edit-card">
+
+  <div class="input-group">
+    <label class="label">Name:</label>
+    <input class="pastel-input" [(ngModel)]="studentData.Name" placeholder="Name" />
+  </div>
+
+  <div class="input-group">
+    <label class="label">Age:</label>
+    <input class="pastel-input" [(ngModel)]="studentData.Age" placeholder="Age" />
+  </div>
+
+  <div class="input-group">
+    <label class="label">Mark:</label>
+    <input class="pastel-input" [(ngModel)]="studentData.Mark" placeholder="Mark" />
+  </div>
+
+  <div class="btn-row">
+    <button class="update-btn" (click)="updateProduct()">Update</button>
+    <button class="home-btn" routerLink="/AllDetails/">Go to Home</button>
+  </div>
+
+</div>

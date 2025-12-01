@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;600&display=swap');
+
+body {
+  background: linear-gradient(135deg, #fdfbff, #f8f4ff, #fef6f8);
+  font-family: 'Quicksand', sans-serif;
+  padding: 40px;
+  color: #444;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #6d6aa5;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Insert Button */
+.insert-btn {
+  background: linear-gradient(135deg, #ffd9e8, #cde8ff);
+  padding: 12px 26px;
+  color: #5f5f76;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto 30px auto;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255, 190, 220, 0.4);
+}
+
+.insert-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #ffe0f0, #d6ecff);
+}
+
+/* Card */
+.pastel-card {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border: 1px solid rgba(255, 228, 241, 0.8);
+  box-shadow: 0 10px 25px rgba(200, 180, 255, 0.2);
+}
+
+/* Table */
+.pastel-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Header */
+.pastel-table thead {
+  background: #e9e3ff;
+}
+
+.pastel-table th {
+  padding: 15px;
+  color: #6b5da6;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Rows */
+.pastel-table tbody tr {
+  border-bottom: 1px solid #f4eaff;
+  transition: 0.2s ease;
+}
+
+.pastel-table tbody tr:hover {
+  background: #fff7ff;
+}
+
+.pastel-table td {
+  padding: 12px;
+  color: #555;
+  font-size: 15px;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ffd0d6;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  color: #b14b63;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 170, 180, 0.3);
+}
+
+.delete-btn:hover {
+  background: #ffc6d0;
+  transform: scale(1.07);
+}
+
+/* Action links */
+.actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.details-link,
+.edit-link {
+  padding: 8px 16px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Details link pastel blue */
+.details-link {
+  background: #d7e9ff;
+  color: #4b6cb1;
+  box-shadow: 0 4px 10px rgba(180, 200, 255, 0.3);
+}
+
+.details-link:hover {
+  background: #cfe0ff;
+  transform: scale(1.07);
+}
+
+/* Edit link pastel lavender */
+.edit-link {
+  background: #e8d9ff;
+  color: #6b4bb1;
+  box-shadow: 0 4px 10px rgba(210, 180, 255, 0.3);
+}
+
+.edit-link:hover {
+  background: #e0d0ff;
+  transform: scale(1.07);
+}

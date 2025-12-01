@@ -1,0 +1,95 @@
+/* Title (same style) */
+.title {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 700;
+  color: #7b6fb1;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+/* Form Container */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Pastel Card (same as table card) */
+.pastel-card {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 35px;
+  width: 450px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(200, 180, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 228, 241, 0.8);
+}
+
+/* Form Groups */
+.form-group {
+  margin-bottom: 20px;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.form-group label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e07993;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Input Fields */
+.form-group input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #e9d8ff;
+  outline: none;
+  background: #ffffff;
+  transition: 0.2s ease;
+  color: #555;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.form-group input:focus {
+  border-color: #cdbdff;
+  box-shadow: 0 0 10px rgba(200, 170, 255, 0.3);
+}
+
+/* Error Text */
+.error-text {
+  font-size: 14px;
+  color: #d47b8a;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Button Container */
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Submit Button (soft pastel) */
+.pastel-submit-btn {
+  background: linear-gradient(135deg, #ffd9e8, #cde8ff);
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  color: #5f5f76;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: 'Quicksand', sans-serif;
+  box-shadow: 0 6px 15px rgba(255, 190, 220, 0.4);
+}
+
+.pastel-submit-btn:hover {
+  background: linear-gradient(135deg, #ffe7f1, #d9efff);
+  transform: translateY(-3px);
+}
